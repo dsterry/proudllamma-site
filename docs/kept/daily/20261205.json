@@ -1,8 +1,72 @@
 {
   "schema_version": 12,
   "id": "daily-20261205",
-  "display_name": "December 5, 2026",
-  "seed": 20443555918,
+  "display_name": "December 05, 2026",
+  "layout": [
+    [
+      "block",
+      "block",
+      "cutout",
+      "cutout",
+      "cutout",
+      "block",
+      "block"
+    ],
+    [
+      "block",
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_1",
+      "ordinary_2",
+      "ordinary_3",
+      "block"
+    ],
+    [
+      "cutout",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_1",
+      "ordinary_2",
+      "ordinary_3",
+      "cutout"
+    ],
+    [
+      "cutout",
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_1",
+      "ordinary_1",
+      "ordinary_2",
+      "cutout"
+    ],
+    [
+      "ordinary_5",
+      "ordinary_2",
+      "ordinary_5",
+      "ordinary_4",
+      "ordinary_4",
+      "ordinary_2",
+      "ordinary_1"
+    ],
+    [
+      "ordinary_5",
+      "ordinary_5",
+      "ordinary_2",
+      "ordinary_4",
+      "ordinary_2",
+      "ordinary_4",
+      "ordinary_2"
+    ],
+    [
+      "block",
+      "block",
+      "block",
+      "ordinary_2",
+      "block",
+      "block",
+      "block"
+    ]
+  ],
   "dots": [
     {
       "id": "ordinary_1",
@@ -24,71 +88,6 @@
       "id": "ordinary_5",
       "spawn_weight": 1.0
     }
-  ],
-  "layout": [
-    [
-      "random",
-      "random",
-      "random",
-      "random",
-      "random",
-      "cutout",
-      "random"
-    ],
-    [
-      "random",
-      "random",
-      "cutout",
-      "random",
-      "random",
-      "random",
-      "random"
-    ],
-    [
-      "random",
-      "random",
-      "random",
-      "block",
-      "block",
-      "random",
-      "block"
-    ],
-    [
-      "random",
-      "random",
-      "cutout",
-      "random",
-      "random",
-      "random",
-      "cutout"
-    ],
-    [
-      "block",
-      "block",
-      "random",
-      "random",
-      "cutout",
-      "block",
-      "cutout"
-    ],
-    [
-      "block",
-      "random",
-      "cutout",
-      "random",
-      "cutout",
-      "random",
-      "random"
-    ],
-    [
-      "random",
-      "random",
-      "random",
-      "random",
-      "random",
-      "random",
-      "random"
-    ]
   ],
   "objectives": [
     {
@@ -122,6 +121,6 @@
     "two_checks": 18,
     "one_check": 21
   },
-  "spawn_neighbor_bias": 0.2,
-  "allow_manual_rotation": true
+  "allow_manual_rotation": true,
+  "spawn_neighbor_bias": 0.2
 }
