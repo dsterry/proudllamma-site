@@ -1,0 +1,126 @@
+{
+  "schema_version": 12,
+  "id": "daily-20270110",
+  "display_name": "January 10, 2027",
+  "layout": [
+    [
+      "ordinary_4",
+      "ordinary_1",
+      "ordinary_5",
+      "cutout",
+      "ordinary_5",
+      "ordinary_1",
+      "ordinary_2"
+    ],
+    [
+      "cutout",
+      "ordinary_1",
+      "ordinary_5",
+      "ordinary_5",
+      "ordinary_5",
+      "ordinary_1",
+      "cutout"
+    ],
+    [
+      "cutout",
+      "block",
+      "cutout",
+      "ordinary_4",
+      "cutout",
+      "block",
+      "cutout"
+    ],
+    [
+      "block",
+      "block",
+      "block",
+      "ordinary_4",
+      "block",
+      "block",
+      "block"
+    ],
+    [
+      "ordinary_2",
+      "ordinary_1",
+      "ordinary_1",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_4",
+      "ordinary_4"
+    ],
+    [
+      "ordinary_1",
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_1",
+      "ordinary_1",
+      "ordinary_5",
+      "ordinary_2"
+    ],
+    [
+      "block",
+      "block",
+      "block",
+      "ordinary_5",
+      "block",
+      "block",
+      "block"
+    ]
+  ],
+  "dots": [
+    {
+      "id": "ordinary_1",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_2",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_3",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_4",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_5",
+      "spawn_weight": 1.0
+    }
+  ],
+  "objectives": [
+    {
+      "type": "collect_color",
+      "dot": "ordinary_1",
+      "amount": 30
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_2",
+      "amount": 30
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_3",
+      "amount": 30
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_4",
+      "amount": 30
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_5",
+      "amount": 30
+    }
+  ],
+  "move_budgets": {
+    "three_checks": 18,
+    "two_checks": 21,
+    "one_check": 24
+  },
+  "allow_manual_rotation": true,
+  "spawn_neighbor_bias": 0.2
+}

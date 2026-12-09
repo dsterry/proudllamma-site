@@ -1,0 +1,126 @@
+{
+  "schema_version": 12,
+  "id": "daily-20261221",
+  "display_name": "December 21, 2026",
+  "layout": [
+    [
+      "cutout",
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_2",
+      "cutout"
+    ],
+    [
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2"
+    ],
+    [
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_2"
+    ],
+    [
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_5",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_3"
+    ],
+    [
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_2"
+    ],
+    [
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2"
+    ],
+    [
+      "cutout",
+      "ordinary_2",
+      "ordinary_2",
+      "ordinary_3",
+      "ordinary_2",
+      "ordinary_2",
+      "cutout"
+    ]
+  ],
+  "dots": [
+    {
+      "id": "ordinary_1",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_2",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_3",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_4",
+      "spawn_weight": 1.0
+    },
+    {
+      "id": "ordinary_5",
+      "spawn_weight": 1.0
+    }
+  ],
+  "objectives": [
+    {
+      "type": "collect_color",
+      "dot": "ordinary_1",
+      "amount": 20
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_2",
+      "amount": 20
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_3",
+      "amount": 20
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_4",
+      "amount": 20
+    },
+    {
+      "type": "collect_color",
+      "dot": "ordinary_5",
+      "amount": 20
+    }
+  ],
+  "move_budgets": {
+    "three_checks": 12,
+    "two_checks": 15,
+    "one_check": 18
+  },
+  "allow_manual_rotation": true,
+  "spawn_neighbor_bias": 0.2
+}
