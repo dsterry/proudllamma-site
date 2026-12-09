@@ -2,7 +2,71 @@
   "schema_version": 12,
   "id": "daily-20261217",
   "display_name": "December 17, 2026",
-  "seed": 20443568026,
+  "layout": [
+    [
+      "block",
+      "block",
+      "cutout",
+      "ordinary_5",
+      "ordinary_3",
+      "ordinary_4",
+      "ordinary_4"
+    ],
+    [
+      "block",
+      "block",
+      "ordinary_5",
+      "ordinary_4",
+      "ordinary_1",
+      "cutout",
+      "block"
+    ],
+    [
+      "ordinary_4",
+      "random",
+      "ordinary_1",
+      "ordinary_3",
+      "ordinary_1",
+      "cutout",
+      "ordinary_5"
+    ],
+    [
+      "ordinary_5",
+      "ordinary_5",
+      "ordinary_1",
+      "ordinary_1",
+      "random",
+      "ordinary_5",
+      "ordinary_5"
+    ],
+    [
+      "ordinary_3",
+      "ordinary_5",
+      "ordinary_3",
+      "ordinary_4",
+      "random",
+      "ordinary_4",
+      "ordinary_4"
+    ],
+    [
+      "block",
+      "cutout",
+      "ordinary_4",
+      "ordinary_3",
+      "ordinary_4",
+      "block",
+      "block"
+    ],
+    [
+      "ordinary_2",
+      "random",
+      "ordinary_3",
+      "ordinary_3",
+      "cutout",
+      "block",
+      "block"
+    ]
+  ],
   "dots": [
     {
       "id": "ordinary_1",
@@ -24,71 +88,6 @@
       "id": "ordinary_5",
       "spawn_weight": 1.0
     }
-  ],
-  "layout": [
-    [
-      "cutout",
-      "block",
-      "random",
-      "random",
-      "random",
-      "cutout",
-      "random"
-    ],
-    [
-      "random",
-      "cutout",
-      "random",
-      "block",
-      "random",
-      "random",
-      "random"
-    ],
-    [
-      "random",
-      "block",
-      "random",
-      "random",
-      "random",
-      "block",
-      "random"
-    ],
-    [
-      "random",
-      "cutout",
-      "cutout",
-      "random",
-      "cutout",
-      "random",
-      "cutout"
-    ],
-    [
-      "block",
-      "random",
-      "random",
-      "random",
-      "random",
-      "random",
-      "cutout"
-    ],
-    [
-      "random",
-      "random",
-      "random",
-      "cutout",
-      "random",
-      "random",
-      "random"
-    ],
-    [
-      "random",
-      "cutout",
-      "random",
-      "cutout",
-      "random",
-      "block",
-      "random"
-    ]
   ],
   "objectives": [
     {
@@ -115,13 +114,28 @@
       "type": "collect_color",
       "dot": "ordinary_5",
       "amount": 20
+    },
+    {
+      "type": "grow_water"
     }
   ],
   "move_budgets": {
-    "three_checks": 24,
-    "two_checks": 27,
-    "one_check": 30
+    "three_checks": 18,
+    "two_checks": 21,
+    "one_check": 24
   },
+  "allow_manual_rotation": true,
   "spawn_neighbor_bias": 0.2,
-  "allow_manual_rotation": true
+  "mechanics": {
+    "water_cells": [
+      [
+        0,
+        3
+      ],
+      [
+        6,
+        2
+      ]
+    ]
+  }
 }
