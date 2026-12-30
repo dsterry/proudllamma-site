@@ -1,0 +1,65 @@
+body { background: linear-gradient(#f2d397, #fcf1d7) fixed; }
+.back { display: inline-block; margin-top: 26px; font: 600 15px 'Avenir Next', sans-serif; text-decoration: none; }
+.back:hover { text-decoration: underline; }
+h1 { font-size: clamp(44px, 5vw, 60px); letter-spacing: -.04em; margin: 30px 0 0; }
+main { width: min(89%, 680px); margin: auto; text-align: left; font-size: 18px; line-height: 1.55; }
+.topics {
+  display: flex;
+  justify-content: flex-start;
+  margin: 18px auto 0;
+  max-width: none;
+  gap: .5rem 1.15rem;
+}
+h2 {
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: normal;
+  letter-spacing: -.025em;
+  line-height: 1.15;
+  margin: 1.25em 0 .45em;
+  scroll-margin-top: 24px;
+}
+details { border-bottom: 1px solid #14395436; }
+summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 15px 0;
+  font: 600 17px/1.4 'Avenir Next', sans-serif;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; font: normal 24px/1 Georgia, serif; }
+details[open] summary::after { content: '−'; }
+summary:hover { color: #874528; }
+main p, main ul { margin: 0 0 1em; }
+.settings dt { font: 600 1rem/1.4 'Avenir Next', sans-serif; }
+.settings dd { margin: .2em 0 1em; }
+main img { width: 1.2em; display: inline; vertical-align: -.23em; }
+main ul { padding-left: 1.3em; }
+li + li { margin-top: .45em; }
+@media (max-width: 650px) {
+  h1 { margin-top: 26px; }
+  .back { margin-top: 18px; }
+  main, summary { font-size: 16px; }
+  .topics { font-size: 14px; gap: .75rem 1rem; }
+  footer { padding-top: 32px; }
+}
+
+main { overflow-wrap: anywhere; }
+h1 { line-height: 1.05; }
+h1 + p, h1 + section { margin-top: 1.3em; }
+h3 { font: 600 1.1em/1.4 'Avenir Next', sans-serif; margin: 1.5em 0 .5em; }
+.eyebrow, .credits-note { font: 500 .9em/1.5 'Avenir Next', sans-serif; }
+.credits-note { margin-top: 2em; }
+pre { white-space: pre-wrap; font: .84em/1.55 monospace; }
+.byline { font-size: 1.25em; }
+.daily { max-width: 570px; text-align: center; }
+.daily .back { display: block; width: fit-content; }
+.daily h1 { margin: 24px auto 0; }
+.daily h1 img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.daily p { text-wrap: balance; }
+.daily .download { display: block; width: fit-content; margin: 1.6em auto; }
+.download img { display: block; width: 144px; }
+.daily .help { font: 600 16px 'Avenir Next', sans-serif; }
+footer > a + nav { margin-top: 26px; }

@@ -101,15 +101,21 @@ header:not(.parallax)::after {
   gap: 2.5%;
   margin: clamp(32px, 4vw, 56px) auto 38px;
 }
-.gallery img { width: 100%; aspect-ratio: 1206 / 2090; object-fit: cover; object-position: top; border-radius: 6px; box-shadow: 0 6px 15px #6f4c2224; }
+.gallery img { width: 100%; border-radius: 6px; box-shadow: 0 6px 15px #6f4c2224; }
 .purchase {
   width: 90%;
   margin: 18px auto 0;
   font: 500 16px/1.55 'Avenir Next', sans-serif;
   text-wrap: balance;
 }
-.purchase span { display: block; }
-.purchase + .description { margin-top: clamp(44px, 5vw, 72px); }
+.purchase br { display: none; }
+.purchase span { display: block; font-size: .92em; }
+.question {
+  width: 90%;
+  margin: .4em auto .9em;
+  font: italic 400 clamp(24px, 2.2vw, 34px)/1.25 Georgia, serif;
+  text-wrap: balance;
+}
 .description { max-width: 56ch; width: 88%; margin: .8em auto; font-size: clamp(18px, 1.6vw, 23px); line-height: 1.5; text-wrap: balance; }
 footer { padding: 60px 20px 44px; }
 footer > a img { margin: 0 auto; }
@@ -119,16 +125,26 @@ nav { flex-wrap: wrap; gap: .8rem 1.5rem; font: 500 15px 'Avenir Next', sans-ser
 dialog { background: transparent; border: none; padding: 0; overflow: visible; }
 dialog::backdrop { background: #071d30ec; }
 video { max-height: 85svh; width: min(88vw, 39svh); }
-button { position: absolute; bottom: 100%; right: 0; border: 0; background: none; color: white; font-size: 32px; cursor: pointer; }
+dialog button { position: absolute; bottom: 100%; right: 0; border: 0; background: none; color: white; font-size: 32px; cursor: pointer; }
 @media (max-width: 650px) {
   :root { --sky: clamp(225px, 36svh, 335px); --water: clamp(205px, 31svh, 310px); }
   .strand { width: 154%; height: clamp(116px, 29vw, 147px); left: 42%; }
   .pitch { max-width: 21ch; }
   .actions { gap: 18px; }
   .purchase { font-size: 15px; }
+  .purchase br { display: inline; }
   .purchase span { margin-top: .5em; }
   nav { max-width: 330px; margin: auto; gap: .9rem 1.1rem; }
-  .gallery { margin-bottom: 26px; }
+  .gallery {
+    width: auto;
+    grid-template-columns: repeat(3, min(62vw, 250px));
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 12px 6vw 20px;
+    margin: 20px auto 6px;
+  }
+  .gallery a { scroll-snap-align: center; }
 }
 
 /* The sky, lettering and horizon stay together until the shore covers them.
