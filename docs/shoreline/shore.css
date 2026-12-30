@@ -1,0 +1,157 @@
+:root {
+  color: #143954;
+  background: #f2d397;
+  font-family: Georgia, 'Times New Roman', serif;
+  text-align: center;
+  --sky: clamp(265px, 42svh, 510px);
+  --water: clamp(242px, 39svh, 490px);
+}
+body { margin: 0; background: linear-gradient(#f2d397, #fcf1d7) 0 100% / 100% calc(100% - var(--sky) - var(--water)) no-repeat; }
+a { color: inherit; text-underline-offset: .24em; }
+a:hover { color: #8e4627; }
+img, video { display: block; height: auto; }
+header {
+  position: relative;
+  height: calc(var(--sky) + var(--water));
+  overflow: clip;
+}
+.distance { height: 0; position: relative; }
+.sky {
+  height: var(--sky);
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.sky::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 220%;
+  mask-image: linear-gradient(black 46%, transparent 64%);
+  background: url(sky.svg?v=3) center top / 100% 100% no-repeat;
+  z-index: 1;
+  pointer-events: none;
+}
+h1 {
+  position: relative;
+  z-index: 2;
+  margin: -.14em 0 0;
+  font-size: min(30vw, calc(var(--sky) * .53));
+  line-height: .95;
+  letter-spacing: -.065em;
+  font-weight: bold;
+  text-shadow: 0 2px #fff8db65;
+}
+h1 span {
+  display: block;
+  font-size: .235em;
+  letter-spacing: .015em;
+  font-weight: normal;
+}
+.sea {
+  position: relative;
+  height: var(--water);
+  background: linear-gradient(#298cb5, #2badbd 46%, #e6d6b0);
+  margin-top: -1px;
+}
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; }
+.strand {
+  position: absolute;
+  z-index: 3;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 960px);
+  height: min(clamp(150px, 14vw, 320px), calc(var(--water) * .61));
+}
+/* Extend opaque sand below each plate so moving the ridges apart
+   never reveals the water underneath. */
+.strand img { position: absolute; width: 100%; left: 0; bottom: 0; height: 100%; }
+.strand .beach {
+  height: 150%; bottom: 2%;
+  filter: drop-shadow(0 -3px 0 #eafff7aa);
+}
+.strand .grass { height: 99.42%; bottom: -10%; }
+.strand .dune { width: 115%; left: -3%; height: 150%; bottom: -28%; }
+.strand .overlook { width: 146.83%; height: 132%; left: -21%; }
+header:not(.parallax) .overlook { display: none; }
+header:not(.parallax)::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  inset: auto 0 0;
+  height: clamp(76px, 8vw, min(190px, calc(var(--water) * .4)));
+  background: url(foreground.svg?v=2) center bottom / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.pitch {
+  font-size: clamp(1.6rem, 2.5vw, 2.7rem);
+  line-height: 1.18;
+  letter-spacing: -.027em;
+  text-wrap: balance;
+  margin: clamp(24px, 4vh, 60px) auto 22px;
+  width: 90%;
+}
+.actions, nav { display: flex; align-items: center; justify-content: center; gap: 1.7rem; }
+#watch { font: 600 16px 'Avenir Next', sans-serif; }
+.gallery {
+  width: min(92%, 780px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5%;
+  margin: clamp(32px, 4vw, 56px) auto 38px;
+}
+.gallery img { width: 100%; aspect-ratio: 1206 / 2090; object-fit: cover; object-position: top; border-radius: 6px; box-shadow: 0 6px 15px #6f4c2224; }
+.purchase {
+  width: 90%;
+  margin: 18px auto 0;
+  font: 500 16px/1.55 'Avenir Next', sans-serif;
+  text-wrap: balance;
+}
+.purchase span { display: block; }
+.purchase + .description { margin-top: clamp(44px, 5vw, 72px); }
+.description { max-width: 56ch; width: 88%; margin: .8em auto; font-size: clamp(18px, 1.6vw, 23px); line-height: 1.5; text-wrap: balance; }
+footer { padding: 60px 20px 44px; }
+footer > a img { margin: 0 auto; }
+.credit { margin: 16px auto 26px; font-size: 17px; line-height: 1.5; }
+.community { display: inline-flex; align-items: center; gap: 6px; }
+nav { flex-wrap: wrap; gap: .8rem 1.5rem; font: 500 15px 'Avenir Next', sans-serif; }
+dialog { background: transparent; border: none; padding: 0; overflow: visible; }
+dialog::backdrop { background: #071d30ec; }
+video { max-height: 85svh; width: min(88vw, 39svh); }
+button { position: absolute; bottom: 100%; right: 0; border: 0; background: none; color: white; font-size: 32px; cursor: pointer; }
+@media (max-width: 650px) {
+  :root { --sky: clamp(225px, 36svh, 335px); --water: clamp(205px, 31svh, 310px); }
+  .strand { width: 154%; height: clamp(116px, 29vw, 147px); left: 42%; }
+  .pitch { max-width: 21ch; }
+  .actions { gap: 18px; }
+  .purchase { font-size: 15px; }
+  .purchase span { margin-top: .5em; }
+  nav { max-width: 330px; margin: auto; gap: .9rem 1.1rem; }
+  .gallery { margin-bottom: 26px; }
+}
+
+/* The sky, lettering and horizon stay together until the shore covers them.
+   The browser samples all four local transforms directly from scroll. */
+@media (prefers-reduced-motion: no-preference) {
+  :root:has(.parallax) { overscroll-behavior-y: none; }
+  .parallax .distance { position: sticky; top: 0; }
+  @supports (animation-timeline: view()) {
+    .parallax { view-timeline: --coast block; }
+    .parallax :where(.beach, .grass, .dune, canvas) {
+      animation: approach linear both;
+      animation-timeline: --coast;
+      animation-range: exit 0% exit 65%;
+    }
+    .parallax .beach { --shift: 62.67%; }
+    .parallax .grass { --shift: 63.62%; }
+    .parallax .dune { --shift: 18.67%; }
+    .parallax canvas {
+      transform-origin: top;
+      animation-name: tide;
+      animation-range-end: exit 42%;
+    }
+  }
+}
+@keyframes approach { to { transform: translateY(var(--shift)); } }
+@keyframes tide { to { transform: scaleY(.01); } }

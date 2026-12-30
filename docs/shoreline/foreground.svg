@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 140" preserveAspectRatio="none">
+  <title>Shoreline · sunlit sand</title>
+  <defs>
+    <!-- The sunlight in sky.svg comes from beyond the right edge. -->
+    <linearGradient id="slope" x1="0" y1="0" x2="1" y2=".18">
+      <stop stop-color="#deba82"/>
+      <stop offset=".35" stop-color="#efcd94"/>
+      <stop offset=".7" stop-color="#f6dca8"/>
+      <stop offset="1" stop-color="#ffebbf"/>
+    </linearGradient>
+    <linearGradient id="lee" x1="0" x2=".08" y1="0" y2="1">
+      <stop stop-color="#c49760" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#dfb478" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".21" stop-color="#f2d397" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#f2d397"/>
+    </linearGradient>
+    <clipPath id="ridge"><path d="M0 22 C210 16 403 100 724 74 S1082 6 1221 17 Q1344 24 1440 49 V140 H0Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#ridge)">
+  <rect width="1440" height="140" fill="url(#slope)"/>
+  <path fill="url(#lee)" d="M724 74 C1045 48 1082 6 1221 17 C1100 14 1060 87 833 122 Q470 137 0 0 H724Z"/>
+  <path fill="#ffedbf" opacity=".8" d="M724 74 C1045 48 1082 6 1221 17 C1090 11 1042 58 724 74Z"/>
+  <path fill="#ffebbf" opacity=".55" d="M0 22 C210 16 403 100 724 74 C401 109 198 26 0 22Z"/>
+  <rect width="1440" height="140" fill="url(#sand)"/>
+  </g>
+</svg>
