@@ -79,6 +79,6 @@ trailer.addEventListener('click', event => {
 });
 
 // Native sticky positioning keeps the whole distant scene on one plane.
-if (new URLSearchParams(location.search).has('parallax') && !still) {
+if (!still) {
   document.querySelector('header').classList.add('parallax');
 }
