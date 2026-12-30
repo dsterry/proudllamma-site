@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
   <title>Rotate wheel</title>
-  <desc>In-game ship wheel from Redoubt puzzle/interaction/rotation_wheel.svg, in site navy.</desc>
+  <desc>Ship’s wheel for rotating the board.</desc>
   <g id="spokes-and-grips">
     <g transform="rotate(0 100 100)">
       <path d="M100 84V25" stroke="#152d4f" stroke-width="6.5" stroke-linecap="round" />
